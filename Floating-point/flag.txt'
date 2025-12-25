@@ -1,0 +1,44 @@
+ ncat --ssl floating.chals.nitectf25.live 1337
+I am the AI Gatekeeper.
+Enter your details so I know you are my Master.
+Answer these questions with EXACT precision...
+
+[Q1]  What is your height in centimeters? 155.984771                                   
+155.984771
+[Q2]  What is your weight in kilograms? 138.660056
+138.660056
+[Q3]  What is your age in years? 59.611045
+59.611045
+[Q4]  What is your heart rate (bpm)? 65.934947
+65.934947
+[Q5]  How many hours do you sleep per night? 15.593681
+15.593681
+[Q6]  What is your body temperature in Celsius? 158.796518
+158.796518
+[Q7]  How many steps do you walk per day? 98.458057
+98.458057
+[Q8]  What is your systolic blood pressure? 15.650545
+15.650545
+[Q9]  How many calories do you consume daily? 78.698366
+78.698366
+[Q10] What is your BMI (Body Mass Index)? 137.919610
+137.919610
+[Q11] How many liters of water do you drink daily? 30.682324
+30.682324
+[Q12] What is your resting metabolic rate (kcal/day)? 30.959638
+30.959638
+[Q13] How many hours do you exercise per week? 22.125601
+22.125601
+[Q14] What is your blood glucose level (mg/dL)? 274.923356
+274.923356
+[Q15] Rate this CTF challenge out of 10: 92.096963
+92.096963
+
+
+Processing through neural network layers...
+========================================
+MASTER PROBABILITY: 0.7331337386
+========================================
+You are the master! Here is your flag:
+nite{br0_i5_n0t_g0nn4_b3_t4K1n6_any1s_j0bs_34x}
+
